@@ -1,0 +1,68 @@
+import { GalleryImage } from "@/types";
+
+export const galleryImages: GalleryImage[] = [
+  {
+    id: "g1",
+    src: "/images/gallery/jerky-spread.jpg",
+    alt: "Assortment of Big G jerky products laid out on butcher paper",
+    width: 800,
+    height: 600,
+    category: "products",
+  },
+  {
+    id: "g2",
+    src: "/images/gallery/market-booth.jpg",
+    alt: "Big G Foods booth at the Old Strathcona Farmers' Market",
+    width: 800,
+    height: 1000,
+    category: "market",
+  },
+  {
+    id: "g3",
+    src: "/images/gallery/smoking-process.jpg",
+    alt: "Jerky smoking in the Big G smokehouse",
+    width: 800,
+    height: 600,
+    category: "process",
+  },
+  {
+    id: "g4",
+    src: "/images/gallery/bbq-sauce-bottles.jpg",
+    alt: "Lineup of Big G BBQ sauce bottles",
+    width: 600,
+    height: 800,
+    category: "products",
+  },
+  {
+    id: "g5",
+    src: "/images/gallery/customers-market.jpg",
+    alt: "Happy customers sampling jerky at the market",
+    width: 800,
+    height: 600,
+    category: "market",
+  },
+  {
+    id: "g6",
+    src: "/images/gallery/bier-sticks-closeup.jpg",
+    alt: "Close-up of handmade bier sticks",
+    width: 600,
+    height: 800,
+    category: "products",
+  },
+  {
+    id: "g7",
+    src: "/images/gallery/spice-rub.jpg",
+    alt: "Big G BBQ rub with fresh spices",
+    width: 800,
+    height: 600,
+    category: "products",
+  },
+  {
+    id: "g8",
+    src: "/images/gallery/market-crowd.jpg",
+    alt: "Busy Saturday morning at the farmers market",
+    width: 800,
+    height: 500,
+    category: "market",
+  },
+];
